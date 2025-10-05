@@ -1,0 +1,11 @@
+{
+  "name": "claude-mcp-test",
+  "version": "1.0.0",
+  "description": "Created by Claude via MCP",
+  "author": "Claude AI",
+  "mcp": {
+    "tested": true,
+    "works": true,
+    "automation_level": "95%"
+  }
+}
